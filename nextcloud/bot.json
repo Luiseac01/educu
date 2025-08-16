@@ -1,0 +1,23 @@
+{
+    "delete_id": {
+        "file_id": 10
+    },
+    "files_delete": {
+        "1": "ucfmrboy-main.rar",
+        "2": "search.ext",
+        "3": "__hmac=fa9d7d2e45fd0832be1b9db8d2b753d00a4b76acfbd76de11d3f0af9a224786d.ext",
+        "4": "__hmac=fa9d7d2e45fd0832be1b9db8d2b753d00a4b76acfbd76de11d3f0af9a224786d.ext",
+        "5": "__hmac=fa9d7d2e45fd0832be1b9db8d2b753d00a4b76acfbd76de11d3f0af9a224786d.ext",
+        "6": "__hmac=fa9d7d2e45fd0832be1b9db8d2b753d00a4b76acfbd76de11d3f0af9a224786d.ext",
+        "7": "__hmac=51cd73aa369463d7d2a81c464609b24c9329fac525b0fca27f73c5c571aa6b86.ext",
+        "8": "__hmac=51cd73aa369463d7d2a81c464609b24c9329fac525b0fca27f73c5c571aa6b86.bin",
+        "9": "index-f1-v1-a1.bin",
+        "10": "__hmac=51cd73aa369463d7d2a81c464609b24c9329fac525b0fca27f73c5c571aa6b86.ext"
+    },
+    "status": {
+        "files_up": 21,
+        "files_size": 27807064,
+        "errors": 0
+    },
+    "files_shares": {}
+}
